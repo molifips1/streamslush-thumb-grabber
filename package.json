@@ -1,0 +1,13 @@
+{
+  "name": "streamslush-thumb-grabber",
+  "version": "1.0.0",
+  "description": "Polls Kick channels, grabs one live frame each via ffmpeg, uploads to Cloudflare R2.",
+  "type": "module",
+  "main": "grabber.js",
+  "scripts": {
+    "start": "node grabber.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0"
+  }
+}
